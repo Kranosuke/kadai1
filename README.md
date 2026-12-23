@@ -4,7 +4,7 @@
 
 ![test](https://github.com/Kranosuke/kadai1/actions/workflows/test.yml/badge.svg)
 
-曲の一覧を、音楽CDに収まるように分けるコマンドです。曲順は変えません。
+好きな曲の一覧を、音楽CDに収まるように分けるコマンドです。曲順は変えません。
 
 ## インストール
 
