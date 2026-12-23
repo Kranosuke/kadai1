@@ -1,5 +1,5 @@
 #!/bin/bash
-# SPDX-FileCopyrightText: 2026 YOUR_NAME
+# SPDX-FileCopyrightText: 2026 Kranosuke
 # SPDX-License-Identifier: BSD-3-Clause
 
 cd "$(dirname "$0")" || exit 1
