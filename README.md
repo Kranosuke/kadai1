@@ -2,15 +2,15 @@
 課題１で利用。
 # cdlistコマンド
 
-![test](https://github.com/USER/REPO/actions/workflows/test.yml/badge.svg)
+![test](https://github.com/Kranosuke/kadai1/actions/workflows/test.yml/badge.svg)
 
 曲の一覧を、音楽CDに収まるように分けるコマンドです。曲順は変えません。
 
 ## インストール
 
 ```bash
-git clone https://github.com/USER/REPO.git
-cd REPO
+git clone https://github.com/Kranosuke/kadai1.git
+cd kadai1
 ```
 
 ## 使い方
